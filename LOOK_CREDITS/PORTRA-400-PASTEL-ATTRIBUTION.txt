@@ -1,0 +1,12 @@
+Portra 400 Pastel is adapted from Kodak Portra 400 2.png in the RawTherapee Film Simulation Collection, version 2015-09-20.
+
+Collection credits: Pat David, Pavlov Dmitry, Michael Ezra.
+Upstream collection asset licence: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), as stated in the collection README.
+Licence: https://creativecommons.org/licenses/by-sa/4.0/
+Collection: https://rawpedia.pixls.us/film_simulation/
+Asset mirror: https://github.com/cedeber/hald-clut/tree/master/HaldCLUT/Film%20Simulation
+Pat David: https://patdavid.net/2013/08/film-emulation-presets-in-gmic-gimp/
+
+Changes by this project: neutral-cast normalization; OKLab chroma shaping; custom lifted-shadow, compressed-highlight tone mapping; cyan/cream split tone; radial gamut compression; fitted conversion into the existing Canon native table. The adapted PORTRA4P.BIN colour data is distributed under CC BY-SA 4.0. No Kodak affiliation or endorsement. The source itself is an artistic emulation, not measured film sensitometry.
+
+The included CN400.BIN is a separate custom Fuji-derived rendering; its provenance and limitations are in CLASSIC-NEGATIVE-400-VALIDATION.json.

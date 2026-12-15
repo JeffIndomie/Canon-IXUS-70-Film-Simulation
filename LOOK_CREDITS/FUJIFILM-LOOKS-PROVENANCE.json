@@ -1,0 +1,59 @@
+{
+  "source": "https://dl.fujifilm-x.com/support/lut/gfx-eterna-55-3d-lut-v110.zip",
+  "assumptions": "Same uncalibrated conversion as the first Classic Negative candidate; native-stage input is assumed sRGB-like Rec.709 RGB; white is assumed 90% scene reflection; native output transfer compatibility unverified.",
+  "looks": [
+    {
+      "file": "ACROS.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_ACROS_33grid_V.1.00.cube",
+      "sha256": "7932c5c29bd5bb4653c08b3684569f1e8137df6b48d7700092e180b6670c1a36"
+    },
+    {
+      "file": "ASTIA.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_ASTIA_33grid_V.1.00.cube",
+      "sha256": "4e50527bd1d681c2cf54e6a9e94017c230487278cdfa6d9ccc09df421a8fd300"
+    },
+    {
+      "file": "CLASCHRM.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_CLASSIC-CHROME_33grid_V.1.00.cube",
+      "sha256": "dcf61dc9151cf9baea5510c350d725b0764beb489ee683f04086f31630fe8333"
+    },
+    {
+      "file": "CLASNEG.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_CLASSIC-Neg._33grid_V.1.00.cube",
+      "sha256": "5ac4da581c4029c293cfe7c37e61f517657c34911b0cf2a245dcf742872b5a87"
+    },
+    {
+      "file": "ETERNABB.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_ETERNA-BB_33grid_V.1.00.cube",
+      "sha256": "33316ef635b254e211597e869b3a64253aed3b7ecc7df93b2869a8a2a2be3d91"
+    },
+    {
+      "file": "ETERNA.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_ETERNA_33grid_V.1.00.cube",
+      "sha256": "ac4b339d82092e0762d213835ad63f91e40461ff7444d51d05014cb2e75b6f20"
+    },
+    {
+      "file": "PRONEG.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_PRO-Neg.Std_33grid_V.1.00.cube",
+      "sha256": "651dd340a756f25bc4827e3c4bd7a671a7f9516c21385cd3a3b6ad1d1f35c184"
+    },
+    {
+      "file": "PROVIA.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_PROVIA_33grid_V.1.00.cube",
+      "sha256": "1c21391e9a05557521ec913b013634e721894f35e61bc6a03d7bfc97c90fc00c"
+    },
+    {
+      "file": "REALAACE.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_REALA-ACE_33grid_V.1.00.cube",
+      "sha256": "66f8987ec62630374041f83cc7d1a82a2fc1722fe07a4c7d4c62a714cd13953e"
+    },
+    {
+      "file": "VELVIA.BIN",
+      "source_cube": "gfx-eterna-55-3d-lut-v110/33Grid/F-Log2/FLog2_to_Velvia_33grid_V.1.00.cube",
+      "sha256": "02b09a12da05ccadde7f807d8ab00aa606d64283e2f3946295fa07008f76382b"
+    }
+  ],
+  "picker_version": 2,
+  "reason_for_fix": "Remove unavailable math.floor; use short LUT filenames to avoid the observed missing long-name entries.",
+  "camera_feedback": "Owner reported picker v2 and the looks working on an IXUS70/IXY Digital10 with GM1.01A. Not a calibrated colour or speed measurement."
+}

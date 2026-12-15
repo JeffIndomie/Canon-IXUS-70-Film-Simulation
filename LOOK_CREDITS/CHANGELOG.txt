@@ -1,0 +1,24 @@
+CHANGELOG for the CC BY-SA 4.0 look files in this project
+==========================================================
+
+GOLD200.BIN  (Kodak Gold 200)
+  Derived from spektrafilm by Andrea Volpato
+  https://github.com/andreavolpato/spektrafilm
+  Licensed CC BY-SA 4.0
+  Modified by Refty (Refty's CHDK LUT project), 2026.
+  Starting point: kodak_gold_200 profile with kodak_portra_endura paper,
+  baked to a 64^3 sRGB HaldCLUT by thedevmark/film-lab.
+  Changes: custom brighter tone curve, controlled warm/cream neutral balance,
+  perceptual chroma shaping and gamut compression, fitted to Canon's 9^3
+  native RAM table and quantized to its packed format.
+
+PORTRA4P.BIN  (Portra 400 Pastel)
+  Adapted from "Kodak Portra 400 2.png", RawTherapee Film Simulation
+  Collection 2015-09-20 (Pat David, Pavlov Dmitry, Michael Ezra), CC BY-SA 4.0.
+  Modified by Refty (Refty's CHDK LUT project), 2026.
+  Changes: neutral-cast normalization; OKLab chroma shaping; custom
+  lifted-shadow, compressed-highlight tone mapping; cyan/cream split tone;
+  radial gamut compression; fitted conversion into the Canon native table.
+
+Both files remain CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+No Kodak affiliation or endorsement.

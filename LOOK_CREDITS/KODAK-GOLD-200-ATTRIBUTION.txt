@@ -1,0 +1,13 @@
+KODAK GOLD 200 - custom IXUS70/SD1000 LUT
+
+Film modeling inspired by spektrafilm by Andrea Volpato.
+Canonical source: https://github.com/andreavolpato/spektrafilm
+Profile/LUT licence: CC BY-SA 4.0.
+Licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+Colour starting point: kodak_gold_200 profile with kodak_portra_endura paper, baked to an sRGB-in/sRGB-out 64^3 HaldCLUT by thedevmark/film-lab.
+Bake source: https://github.com/thedevmark/film-lab/tree/main/luts/open
+
+Modified for Refty's CHDK LUT project with Codex: a custom brighter tone curve, controlled warm/cream neutral balance, perceptual chroma shaping and gamut compression, fitted to Canon's 9^3 native RAM table and quantized to its packed format. The adapted GOLD200.BIN colour data remains CC BY-SA 4.0.
+
+This is an adapted emulation, not an official Kodak product, an endorsement, or a calibrated reproduction of film on this camera.
