@@ -1,0 +1,60 @@
+# Look credits and notices
+
+The picker script and tools in this repository are GPL-2.0 (see `../LICENSE`).
+The look files (`CHDK/LUTS/*.BIN`) are colour data with their own sources and
+terms, listed below. The GPL does not apply to them.
+
+## Fujifilm-based looks
+
+Files: ACROS, ASTIA, CLASCHRM, CLASNEG, ETERNA, ETERNABB, PRONEG, PROVIA,
+REALAACE, VELVIA (and the custom CN400, CN_SOFT, see below).
+
+Converted from Fujifilm's official F-Log2 LUTs:
+
+- https://dl.fujifilm-x.com/support/lut/gfx-eterna-55-3d-lut-v110.zip
+- https://www.fujifilm-x.com/global/support/download/lut/
+
+Source file names, checksums and conversion assumptions are in
+`FUJIFILM-LOOKS-PROVENANCE.json`. The original author's notes, as distributed
+with the earlier packages:
+
+> This is still an experimental, camera-specific conversion, not an official
+> Fujifilm or CHDK film-simulation feature. Colour conversion is uncalibrated;
+> these are approximations, not a promise of identical Fujifilm camera output.
+
+> These are approximations made for this camera. They aren't identical to a
+> Fujifilm camera or real film. There's no grain effect.
+
+> This package is an independent experimental addition; it is not an official
+> Fujifilm product.
+
+> Not affiliated with Canon, Fujifilm or Kodak.
+
+The look names are used only to say which Fujifilm LUT each file was converted
+from. You can rebuild these files yourself from Fujifilm's download with the
+tools in `../tools`.
+
+**Classic Negative 400 (CN400) and Classic Negative Soft (CN_SOFT)** are
+separate custom Fuji-derived renderings made by the original author. The
+attribution note below mentions a `CLASSIC-NEGATIVE-400-VALIDATION.json`; that
+file was not part of the distributed package, so it is not included here.
+
+## Kodak Gold 200 (GOLD200.BIN)
+
+Adapted from spektrafilm by Andrea Volpato, CC BY-SA 4.0. See
+`KODAK-GOLD-200-ATTRIBUTION.txt`, `SPEKTRAFILM_LICENSE.txt` (kept unmodified,
+as its author asks) and `CHANGELOG.txt`.
+
+## Portra 400 Pastel (PORTRA4P.BIN)
+
+Adapted from the RawTherapee Film Simulation Collection (Pat David, Pavlov
+Dmitry, Michael Ezra), CC BY-SA 4.0. See `PORTRA-400-PASTEL-ATTRIBUTION.txt`
+and `CHANGELOG.txt`.
+
+## Original Canon table (IX70ORIG.BIN)
+
+A copy of the camera's own colour table, read from the IXUS 70's memory. The
+picker needs it to check the camera and to restore the normal colours. It is
+the same for firmware 1.00C, 1.01A, 1.01B and 1.02A
+(MD5 `a0d0c995940b904381d460aa0747e5d8`). Canon is the source of this data;
+this project is not affiliated with or endorsed by Canon.
