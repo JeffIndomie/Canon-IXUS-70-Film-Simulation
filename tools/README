@@ -1,0 +1,28 @@
+# Optional: convert another look on a computer
+
+Requires desktop Python 3 (standard library only). This step is not needed for
+the looks already supplied. Run commands from this folder; keep IX70ORIG.BIN
+beside the scripts.
+
+For an official Fujifilm F-Log2-to-film-simulation .cube (for example from
+https://www.fujifilm-x.com/global/support/download/lut/):
+
+    python3 prepare_classic_negative.py path/to/look.cube --output MYLOOK.BIN
+
+Despite the helper name, it accepts the other official F-Log2 film looks too.
+Do not use an F-Log or F-Log2C LUT with this helper. The conversion assumes an
+sRGB-like Rec.709 native input, 90% scene-white mapping, F-Gamut conversion and
+F-Log2 encoding. This mapping is not camera-calibrated.
+
+For an RGB-to-RGB LUT already prepared for this native stage:
+
+    python3 compile_lut.py path/to/prepared.cube MYLOOK.BIN
+
+Copy the resulting 2916-byte file to CHDK/LUTS on the card, then rerun the
+picker. Use at most eight letters/numbers in the filename before .BIN. The
+converter cannot guarantee that an arbitrary LUT has the right colour space or
+contrast. A renamed .cube file will not work.
+
+On Windows, use `py` instead of `python3` if that is how Python was installed.
+
+These tools are GPL-2.0 (see ../LICENSE).
