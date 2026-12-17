@@ -17,7 +17,7 @@ install guide and optional desktop tools. CHDK itself comes from the official
 autobuild; each guide links the right build.
 
 | Canon firmware | Package | Release zip |
-|---|---|---|---|
+|---|---|---|
 | GM1.00C | [firmware-1.00C](firmware-1.00C/) | `IXUS70-LUT-Picker-v3.6-fw1.00C.zip` |
 | GM1.01A | [firmware-1.01A](firmware-1.01A/) | `IXUS70-LUT-Picker-v3.6-fw1.01A.zip` |
 | GM1.01B | [firmware-1.01B](firmware-1.01B/) | `IXUS70-LUT-Picker-v3.6-fw1.01B.zip` |
