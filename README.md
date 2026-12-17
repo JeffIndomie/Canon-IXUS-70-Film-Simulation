@@ -16,12 +16,12 @@ complete: the picker, 14 looks, Canon's original colour table, credits,
 install guide and optional desktop tools. CHDK itself comes from the official
 autobuild; each guide links the right build.
 
-| Canon firmware | Package | Release zip | Tested |
+| Canon firmware | Package | Release zip |
 |---|---|---|---|
-| GM1.00C | [firmware-1.00C](firmware-1.00C/) | `IXUS70-LUT-Picker-v3.6-fw1.00C.zip` | On a real camera |
-| GM1.01A | [firmware-1.01A](firmware-1.01A/) | `IXUS70-LUT-Picker-v3.6-fw1.01A.zip` | v2 on a real camera; v3 in an emulator |
-| GM1.01B | [firmware-1.01B](firmware-1.01B/) | `IXUS70-LUT-Picker-v3.6-fw1.01B.zip` | Emulator only |
-| GM1.02A | [firmware-1.02A](firmware-1.02A/) | `IXUS70-LUT-Picker-v3.6-fw1.02A.zip` | Emulator only |
+| GM1.00C | [firmware-1.00C](firmware-1.00C/) | `IXUS70-LUT-Picker-v3.6-fw1.00C.zip` |
+| GM1.01A | [firmware-1.01A](firmware-1.01A/) | `IXUS70-LUT-Picker-v3.6-fw1.01A.zip` |
+| GM1.01B | [firmware-1.01B](firmware-1.01B/) | `IXUS70-LUT-Picker-v3.6-fw1.01B.zip` |
+| GM1.02A | [firmware-1.02A](firmware-1.02A/) | `IXUS70-LUT-Picker-v3.6-fw1.02A.zip` |
 
 The zips are on the [Releases](../../releases) page. You can also download
 this repository and use the folder for your firmware.
